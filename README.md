@@ -26,11 +26,11 @@
 <img src="https://readme-typing-svg.herokuapp.com/?lines=⚡+Recent+Activity;&font=Poppins">
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#1](https://github.com/OpenBangla/dhoni/pull/1#issuecomment-7236997886) in [OpenBangla/dhoni](https://github.com/OpenBangla/dhoni)
-2. ℹ️ Labeled PR [#784](https://github.com/cordx56/rustowl/pull/784) in [cordx56/rustowl](https://github.com/cordx56/rustowl)
-3. ℹ️ Unlabeled PR [#784](https://github.com/cordx56/rustowl/pull/784) in [cordx56/rustowl](https://github.com/cordx56/rustowl)
-4. ℹ️ Labeled PR [#784](https://github.com/cordx56/rustowl/pull/784) in [cordx56/rustowl](https://github.com/cordx56/rustowl)
-5. ℹ️ Unlabeled PR [#784](https://github.com/cordx56/rustowl/pull/784) in [cordx56/rustowl](https://github.com/cordx56/rustowl)
+1. 🎉 Merged PR [#73](https://github.com/x86sim/x86sim/pull/73) in [x86sim/x86sim](https://github.com/x86sim/x86sim)
+2. 🗣 Commented on [#5](https://github.com/OpenBangla/next-gen-ime/pull/5#issuecomment-7243017466) in [OpenBangla/next-gen-ime](https://github.com/OpenBangla/next-gen-ime)
+3. ℹ️ Reopened PR [#5](https://github.com/OpenBangla/next-gen-ime/pull/5) in [OpenBangla/next-gen-ime](https://github.com/OpenBangla/next-gen-ime)
+4. ❌ Closed PR [#5](https://github.com/OpenBangla/next-gen-ime/pull/5) in [OpenBangla/next-gen-ime](https://github.com/OpenBangla/next-gen-ime)
+5. 💪 Opened PR [#73](https://github.com/x86sim/x86sim/pull/73) in [x86sim/x86sim](https://github.com/x86sim/x86sim)
 <!--END_SECTION:activity-->
 
 <img src="https://raw.githubusercontent.com/MuntasirSZN/MuntasirSZN/refs/heads/output/github-contribution-grid-snake.svg">
