@@ -26,11 +26,11 @@
 <img src="https://readme-typing-svg.herokuapp.com/?lines=⚡+Recent+Activity;&font=Poppins">
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#73](https://github.com/x86sim/x86sim/pull/73) in [x86sim/x86sim](https://github.com/x86sim/x86sim)
-2. 🗣 Commented on [#5](https://github.com/OpenBangla/next-gen-ime/pull/5#issuecomment-7243017466) in [OpenBangla/next-gen-ime](https://github.com/OpenBangla/next-gen-ime)
-3. ℹ️ Reopened PR [#5](https://github.com/OpenBangla/next-gen-ime/pull/5) in [OpenBangla/next-gen-ime](https://github.com/OpenBangla/next-gen-ime)
-4. ❌ Closed PR [#5](https://github.com/OpenBangla/next-gen-ime/pull/5) in [OpenBangla/next-gen-ime](https://github.com/OpenBangla/next-gen-ime)
-5. 💪 Opened PR [#73](https://github.com/x86sim/x86sim/pull/73) in [x86sim/x86sim](https://github.com/x86sim/x86sim)
+1. 🎉 Merged PR [#155](https://github.com/MuntasirSZN/dotfiles/pull/155) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
+2. ℹ️ Labeled PR [#155](https://github.com/MuntasirSZN/dotfiles/pull/155) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
+3. ℹ️ Labeled PR [#155](https://github.com/MuntasirSZN/dotfiles/pull/155) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
+4. 💪 Opened PR [#155](https://github.com/MuntasirSZN/dotfiles/pull/155) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
+5. 🎉 Merged PR [#73](https://github.com/x86sim/x86sim/pull/73) in [x86sim/x86sim](https://github.com/x86sim/x86sim)
 <!--END_SECTION:activity-->
 
 <img src="https://raw.githubusercontent.com/MuntasirSZN/MuntasirSZN/refs/heads/output/github-contribution-grid-snake.svg">
