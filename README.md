@@ -26,11 +26,11 @@
 <img src="https://readme-typing-svg.herokuapp.com/?lines=⚡+Recent+Activity;&font=Poppins">
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#156](https://github.com/MuntasirSZN/dotfiles/pull/156) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
-2. ℹ️ Labeled PR [#156](https://github.com/MuntasirSZN/dotfiles/pull/156) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
-3. ℹ️ Labeled PR [#156](https://github.com/MuntasirSZN/dotfiles/pull/156) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
-4. 💪 Opened PR [#156](https://github.com/MuntasirSZN/dotfiles/pull/156) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
-5. ❌ Closed PR [#15282](https://github.com/uutils/coreutils/pull/15282) in [uutils/coreutils](https://github.com/uutils/coreutils)
+1. 🗣 Commented on [#25](https://github.com/OpenBangla/new-website/issues/25#issuecomment-7318630327) in [OpenBangla/new-website](https://github.com/OpenBangla/new-website)
+2. 🗣 Commented on [#2](https://github.com/estebanhiram/hypr-autoscroll/issues/2#issuecomment-7315777250) in [estebanhiram/hypr-autoscroll](https://github.com/estebanhiram/hypr-autoscroll)
+3. ℹ️ Labeled issue [#71](https://github.com/wimpysworld/nothing-but-nix/issues/71) in [wimpysworld/nothing-but-nix](https://github.com/wimpysworld/nothing-but-nix)
+4. ❗ Opened issue [#71](https://github.com/wimpysworld/nothing-but-nix/issues/71) in [wimpysworld/nothing-but-nix](https://github.com/wimpysworld/nothing-but-nix)
+5. 🎉 Merged PR [#157](https://github.com/MuntasirSZN/dotfiles/pull/157) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
 <!--END_SECTION:activity-->
 
 <img src="https://raw.githubusercontent.com/MuntasirSZN/MuntasirSZN/refs/heads/output/github-contribution-grid-snake.svg">
