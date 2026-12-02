@@ -26,11 +26,11 @@
 <img src="https://readme-typing-svg.herokuapp.com/?lines=⚡+Recent+Activity;&font=Poppins">
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#25](https://github.com/OpenBangla/new-website/issues/25#issuecomment-7318630327) in [OpenBangla/new-website](https://github.com/OpenBangla/new-website)
-2. 🗣 Commented on [#2](https://github.com/estebanhiram/hypr-autoscroll/issues/2#issuecomment-7315777250) in [estebanhiram/hypr-autoscroll](https://github.com/estebanhiram/hypr-autoscroll)
-3. ℹ️ Labeled issue [#71](https://github.com/wimpysworld/nothing-but-nix/issues/71) in [wimpysworld/nothing-but-nix](https://github.com/wimpysworld/nothing-but-nix)
-4. ❗ Opened issue [#71](https://github.com/wimpysworld/nothing-but-nix/issues/71) in [wimpysworld/nothing-but-nix](https://github.com/wimpysworld/nothing-but-nix)
-5. 🎉 Merged PR [#157](https://github.com/MuntasirSZN/dotfiles/pull/157) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
+1. 🗣 Commented on [#11649](https://github.com/rolldown/rolldown/pull/11649#issuecomment-7342866923) in [rolldown/rolldown](https://github.com/rolldown/rolldown)
+2. 🗣 Commented on [#511249](https://github.com/NixOS/nixpkgs/pull/511249#issuecomment-7342822946) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
+3. 🗣 Commented on [#511249](https://github.com/NixOS/nixpkgs/pull/511249#issuecomment-7342403375) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
+4. 🗣 Commented on [#25](https://github.com/OpenBangla/new-website/issues/25#issuecomment-7338000484) in [OpenBangla/new-website](https://github.com/OpenBangla/new-website)
+5. 🗣 Commented on [#5](https://github.com/OpenBangla/next-gen-ime/pull/5#issuecomment-7337164287) in [OpenBangla/next-gen-ime](https://github.com/OpenBangla/next-gen-ime)
 <!--END_SECTION:activity-->
 
 <img src="https://raw.githubusercontent.com/MuntasirSZN/MuntasirSZN/refs/heads/output/github-contribution-grid-snake.svg">
