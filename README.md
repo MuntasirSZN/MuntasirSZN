@@ -26,11 +26,11 @@
 <img src="https://readme-typing-svg.herokuapp.com/?lines=⚡+Recent+Activity;&font=Poppins">
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#161](https://github.com/MuntasirSZN/dotfiles/pull/161) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
-2. 💪 Opened PR [#161](https://github.com/MuntasirSZN/dotfiles/pull/161) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
-3. ℹ️ Labeled PR [#161](https://github.com/MuntasirSZN/dotfiles/pull/161) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
+1. 🗣 Commented on [#374](https://github.com/hyprwm/xdg-desktop-portal-hyprland/issues/374#issuecomment-7427883246) in [hyprwm/xdg-desktop-portal-hyprland](https://github.com/hyprwm/xdg-desktop-portal-hyprland)
+2. 🎉 Merged PR [#161](https://github.com/MuntasirSZN/dotfiles/pull/161) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
+3. 💪 Opened PR [#161](https://github.com/MuntasirSZN/dotfiles/pull/161) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
 4. ℹ️ Labeled PR [#161](https://github.com/MuntasirSZN/dotfiles/pull/161) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
-5. 🎉 Merged PR [#160](https://github.com/MuntasirSZN/dotfiles/pull/160) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
+5. ℹ️ Labeled PR [#161](https://github.com/MuntasirSZN/dotfiles/pull/161) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
 <!--END_SECTION:activity-->
 
 <img src="https://raw.githubusercontent.com/MuntasirSZN/MuntasirSZN/refs/heads/output/github-contribution-grid-snake.svg">
