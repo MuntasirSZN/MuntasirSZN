@@ -26,11 +26,11 @@
 <img src="https://readme-typing-svg.herokuapp.com/?lines=⚡+Recent+Activity;&font=Poppins">
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#490](https://github.com/OpenBangla/OpenBangla-Keyboard/issues/490) in [OpenBangla/OpenBangla-Keyboard](https://github.com/OpenBangla/OpenBangla-Keyboard)
-2. 💪 Opened PR [#51](https://github.com/OpenBangla/new-website/pull/51) in [OpenBangla/new-website](https://github.com/OpenBangla/new-website)
-3. 🗣 Commented on [#50](https://github.com/OpenBangla/new-website/pull/50#issuecomment-7460662784) in [OpenBangla/new-website](https://github.com/OpenBangla/new-website)
-4. ❌ Closed PR [#50](https://github.com/OpenBangla/new-website/pull/50) in [OpenBangla/new-website](https://github.com/OpenBangla/new-website)
-5. 💪 Opened PR [#50](https://github.com/OpenBangla/new-website/pull/50) in [OpenBangla/new-website](https://github.com/OpenBangla/new-website)
+1. 🎉 Merged PR [#51](https://github.com/OpenBangla/new-website/pull/51) in [OpenBangla/new-website](https://github.com/OpenBangla/new-website)
+2. ❗ Opened issue [#490](https://github.com/OpenBangla/OpenBangla-Keyboard/issues/490) in [OpenBangla/OpenBangla-Keyboard](https://github.com/OpenBangla/OpenBangla-Keyboard)
+3. 💪 Opened PR [#51](https://github.com/OpenBangla/new-website/pull/51) in [OpenBangla/new-website](https://github.com/OpenBangla/new-website)
+4. 🗣 Commented on [#50](https://github.com/OpenBangla/new-website/pull/50#issuecomment-7460662784) in [OpenBangla/new-website](https://github.com/OpenBangla/new-website)
+5. ❌ Closed PR [#50](https://github.com/OpenBangla/new-website/pull/50) in [OpenBangla/new-website](https://github.com/OpenBangla/new-website)
 <!--END_SECTION:activity-->
 
 <img src="https://raw.githubusercontent.com/MuntasirSZN/MuntasirSZN/refs/heads/output/github-contribution-grid-snake.svg">
