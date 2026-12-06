@@ -26,11 +26,11 @@
 <img src="https://readme-typing-svg.herokuapp.com/?lines=⚡+Recent+Activity;&font=Poppins">
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#11](https://github.com/OpenBangla/manual/issues/11#issuecomment-7441626591) in [OpenBangla/manual](https://github.com/OpenBangla/manual)
-2. 🎉 Merged PR [#162](https://github.com/MuntasirSZN/dotfiles/pull/162) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
-3. ℹ️ Labeled PR [#162](https://github.com/MuntasirSZN/dotfiles/pull/162) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
-4. ℹ️ Labeled PR [#162](https://github.com/MuntasirSZN/dotfiles/pull/162) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
-5. 💪 Opened PR [#162](https://github.com/MuntasirSZN/dotfiles/pull/162) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
+1. 🗣 Commented on [#43](https://github.com/OpenBangla/new-website/pull/43#issuecomment-7453651967) in [OpenBangla/new-website](https://github.com/OpenBangla/new-website)
+2. 🎉 Merged PR [#163](https://github.com/MuntasirSZN/dotfiles/pull/163) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
+3. ℹ️ Labeled PR [#163](https://github.com/MuntasirSZN/dotfiles/pull/163) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
+4. ℹ️ Labeled PR [#163](https://github.com/MuntasirSZN/dotfiles/pull/163) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
+5. 💪 Opened PR [#163](https://github.com/MuntasirSZN/dotfiles/pull/163) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
 <!--END_SECTION:activity-->
 
 <img src="https://raw.githubusercontent.com/MuntasirSZN/MuntasirSZN/refs/heads/output/github-contribution-grid-snake.svg">
