@@ -26,11 +26,11 @@
 <img src="https://readme-typing-svg.herokuapp.com/?lines=⚡+Recent+Activity;&font=Poppins">
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#490](https://github.com/OpenBangla/OpenBangla-Keyboard/issues/490) in [OpenBangla/OpenBangla-Keyboard](https://github.com/OpenBangla/OpenBangla-Keyboard)
-2. 🗣 Commented on [#784](https://github.com/cordx56/rustowl/pull/784#issuecomment-7670798460) in [cordx56/rustowl](https://github.com/cordx56/rustowl)
-3. 🎉 Merged PR [#170](https://github.com/MuntasirSZN/dotfiles/pull/170) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
-4. ℹ️ Labeled PR [#170](https://github.com/MuntasirSZN/dotfiles/pull/170) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
-5. ℹ️ Labeled PR [#170](https://github.com/MuntasirSZN/dotfiles/pull/170) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
+1. 💪 Opened PR [#53](https://github.com/OpenBangla/new-website/pull/53) in [OpenBangla/new-website](https://github.com/OpenBangla/new-website)
+2. 🗣 Commented on [#42](https://github.com/OpenBangla/new-website/issues/42#issuecomment-7704439176) in [OpenBangla/new-website](https://github.com/OpenBangla/new-website)
+3. 🗣 Commented on [#42](https://github.com/OpenBangla/new-website/issues/42#issuecomment-7703884071) in [OpenBangla/new-website](https://github.com/OpenBangla/new-website)
+4. 🗣 Commented on [#42](https://github.com/OpenBangla/new-website/issues/42#issuecomment-7701116778) in [OpenBangla/new-website](https://github.com/OpenBangla/new-website)
+5. 🗣 Commented on [#42](https://github.com/OpenBangla/new-website/issues/42#issuecomment-7700007660) in [OpenBangla/new-website](https://github.com/OpenBangla/new-website)
 <!--END_SECTION:activity-->
 
 <img src="https://raw.githubusercontent.com/MuntasirSZN/MuntasirSZN/refs/heads/output/github-contribution-grid-snake.svg">
