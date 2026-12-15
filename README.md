@@ -26,11 +26,11 @@
 <img src="https://readme-typing-svg.herokuapp.com/?lines=⚡+Recent+Activity;&font=Poppins">
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#53](https://github.com/OpenBangla/new-website/pull/53) in [OpenBangla/new-website](https://github.com/OpenBangla/new-website)
-2. 🗣 Commented on [#42](https://github.com/OpenBangla/new-website/issues/42#issuecomment-7704439176) in [OpenBangla/new-website](https://github.com/OpenBangla/new-website)
-3. 🗣 Commented on [#42](https://github.com/OpenBangla/new-website/issues/42#issuecomment-7703884071) in [OpenBangla/new-website](https://github.com/OpenBangla/new-website)
-4. 🗣 Commented on [#42](https://github.com/OpenBangla/new-website/issues/42#issuecomment-7701116778) in [OpenBangla/new-website](https://github.com/OpenBangla/new-website)
-5. 🗣 Commented on [#42](https://github.com/OpenBangla/new-website/issues/42#issuecomment-7700007660) in [OpenBangla/new-website](https://github.com/OpenBangla/new-website)
+1. 🎉 Merged PR [#54](https://github.com/OpenBangla/new-website/pull/54) in [OpenBangla/new-website](https://github.com/OpenBangla/new-website)
+2. 💪 Opened PR [#54](https://github.com/OpenBangla/new-website/pull/54) in [OpenBangla/new-website](https://github.com/OpenBangla/new-website)
+3. 🗣 Commented on [#259](https://github.com/kem-a/AppManager/pull/259#issuecomment-7727009923) in [kem-a/AppManager](https://github.com/kem-a/AppManager)
+4. 🗣 Commented on [#259](https://github.com/kem-a/AppManager/pull/259#issuecomment-7726797425) in [kem-a/AppManager](https://github.com/kem-a/AppManager)
+5. 🗣 Commented on [#259](https://github.com/kem-a/AppManager/pull/259#issuecomment-7726472500) in [kem-a/AppManager](https://github.com/kem-a/AppManager)
 <!--END_SECTION:activity-->
 
 <img src="https://raw.githubusercontent.com/MuntasirSZN/MuntasirSZN/refs/heads/output/github-contribution-grid-snake.svg">
