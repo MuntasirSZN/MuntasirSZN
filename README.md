@@ -26,11 +26,11 @@
 <img src="https://readme-typing-svg.herokuapp.com/?lines=⚡+Recent+Activity;&font=Poppins">
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#54](https://github.com/OpenBangla/new-website/pull/54) in [OpenBangla/new-website](https://github.com/OpenBangla/new-website)
-2. 💪 Opened PR [#54](https://github.com/OpenBangla/new-website/pull/54) in [OpenBangla/new-website](https://github.com/OpenBangla/new-website)
-3. 🗣 Commented on [#259](https://github.com/kem-a/AppManager/pull/259#issuecomment-7727009923) in [kem-a/AppManager](https://github.com/kem-a/AppManager)
-4. 🗣 Commented on [#259](https://github.com/kem-a/AppManager/pull/259#issuecomment-7726797425) in [kem-a/AppManager](https://github.com/kem-a/AppManager)
-5. 🗣 Commented on [#259](https://github.com/kem-a/AppManager/pull/259#issuecomment-7726472500) in [kem-a/AppManager](https://github.com/kem-a/AppManager)
+1. ❌ Closed PR [#783](https://github.com/cordx56/rustowl/pull/783) in [cordx56/rustowl](https://github.com/cordx56/rustowl)
+2. 🗣 Commented on [#15294](https://github.com/uutils/coreutils/pull/15294#issuecomment-7760515604) in [uutils/coreutils](https://github.com/uutils/coreutils)
+3. 🗣 Commented on [#26025](https://github.com/oxc-project/oxc/pull/26025#issuecomment-7760538248) in [oxc-project/oxc](https://github.com/oxc-project/oxc)
+4. 🗣 Commented on [#259](https://github.com/kem-a/AppManager/pull/259#issuecomment-7759512382) in [kem-a/AppManager](https://github.com/kem-a/AppManager)
+5. 🗣 Commented on [#3](https://github.com/AwAUI/AwA.Code/issues/3#issuecomment-7757993491) in [AwAUI/AwA.Code](https://github.com/AwAUI/AwA.Code)
 <!--END_SECTION:activity-->
 
 <img src="https://raw.githubusercontent.com/MuntasirSZN/MuntasirSZN/refs/heads/output/github-contribution-grid-snake.svg">
