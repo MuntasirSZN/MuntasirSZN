@@ -26,11 +26,11 @@
 <img src="https://readme-typing-svg.herokuapp.com/?lines=⚡+Recent+Activity;&font=Poppins">
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#173](https://github.com/MuntasirSZN/dotfiles/pull/173) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
-2. ℹ️ Labeled PR [#173](https://github.com/MuntasirSZN/dotfiles/pull/173) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
-3. ℹ️ Labeled PR [#173](https://github.com/MuntasirSZN/dotfiles/pull/173) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
-4. 💪 Opened PR [#173](https://github.com/MuntasirSZN/dotfiles/pull/173) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
-5. ❌ Closed PR [#783](https://github.com/cordx56/rustowl/pull/783) in [cordx56/rustowl](https://github.com/cordx56/rustowl)
+1. 🎉 Merged PR [#174](https://github.com/MuntasirSZN/dotfiles/pull/174) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
+2. ℹ️ Labeled PR [#174](https://github.com/MuntasirSZN/dotfiles/pull/174) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
+3. ℹ️ Labeled PR [#174](https://github.com/MuntasirSZN/dotfiles/pull/174) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
+4. 💪 Opened PR [#174](https://github.com/MuntasirSZN/dotfiles/pull/174) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
+5. 🎉 Merged PR [#173](https://github.com/MuntasirSZN/dotfiles/pull/173) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
 <!--END_SECTION:activity-->
 
 <img src="https://raw.githubusercontent.com/MuntasirSZN/MuntasirSZN/refs/heads/output/github-contribution-grid-snake.svg">
