@@ -26,11 +26,11 @@
 <img src="https://readme-typing-svg.herokuapp.com/?lines=⚡+Recent+Activity;&font=Poppins">
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#72](https://github.com/duxlabs-dev/dux-greeter/pull/72) in [duxlabs-dev/dux-greeter](https://github.com/duxlabs-dev/dux-greeter)
-2. 🎉 Merged PR [#175](https://github.com/MuntasirSZN/dotfiles/pull/175) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
-3. 🎉 Merged PR [#11649](https://github.com/rolldown/rolldown/pull/11649) in [rolldown/rolldown](https://github.com/rolldown/rolldown)
-4. 🎉 Merged PR [#321](https://github.com/phucvinh57/biopass/pull/321) in [phucvinh57/biopass](https://github.com/phucvinh57/biopass)
-5. 🎉 Merged PR [#322](https://github.com/phucvinh57/biopass/pull/322) in [phucvinh57/biopass](https://github.com/phucvinh57/biopass)
+1. 💪 Opened PR [#312464](https://github.com/Homebrew/homebrew-cask/pull/312464) in [Homebrew/homebrew-cask](https://github.com/Homebrew/homebrew-cask)
+2. ❌ Closed PR [#33](https://github.com/MuntasirSZN/fast-natord/pull/33) in [MuntasirSZN/fast-natord](https://github.com/MuntasirSZN/fast-natord)
+3. ❌ Closed PR [#29](https://github.com/MuntasirSZN/fast-natord/pull/29) in [MuntasirSZN/fast-natord](https://github.com/MuntasirSZN/fast-natord)
+4. ❌ Closed PR [#31](https://github.com/MuntasirSZN/fast-natord/pull/31) in [MuntasirSZN/fast-natord](https://github.com/MuntasirSZN/fast-natord)
+5. ❌ Closed PR [#30](https://github.com/MuntasirSZN/fast-natord/pull/30) in [MuntasirSZN/fast-natord](https://github.com/MuntasirSZN/fast-natord)
 <!--END_SECTION:activity-->
 
 <img src="https://raw.githubusercontent.com/MuntasirSZN/MuntasirSZN/refs/heads/output/github-contribution-grid-snake.svg">
