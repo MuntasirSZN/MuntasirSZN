@@ -26,11 +26,11 @@
 <img src="https://readme-typing-svg.herokuapp.com/?lines=⚡+Recent+Activity;&font=Poppins">
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#796](https://github.com/cordx56/rustowl/pull/796) in [cordx56/rustowl](https://github.com/cordx56/rustowl)
-2. ℹ️ Unlabeled PR [#796](https://github.com/cordx56/rustowl/pull/796) in [cordx56/rustowl](https://github.com/cordx56/rustowl)
-3. 💪 Opened PR [#797](https://github.com/cordx56/rustowl/pull/797) in [cordx56/rustowl](https://github.com/cordx56/rustowl)
-4. ℹ️ Labeled PR [#796](https://github.com/cordx56/rustowl/pull/796) in [cordx56/rustowl](https://github.com/cordx56/rustowl)
-5. 💪 Opened PR [#796](https://github.com/cordx56/rustowl/pull/796) in [cordx56/rustowl](https://github.com/cordx56/rustowl)
+1. ❌ Closed PR [#4723](https://github.com/duxlabs-dev/dux-shell/pull/4723) in [duxlabs-dev/dux-shell](https://github.com/duxlabs-dev/dux-shell)
+2. 🗣 Commented on [#4723](https://github.com/duxlabs-dev/dux-shell/pull/4723#issuecomment-7871109970) in [duxlabs-dev/dux-shell](https://github.com/duxlabs-dev/dux-shell)
+3. 💪 Opened PR [#4724](https://github.com/duxlabs-dev/dux-shell/pull/4724) in [duxlabs-dev/dux-shell](https://github.com/duxlabs-dev/dux-shell)
+4. 💪 Opened PR [#4723](https://github.com/duxlabs-dev/dux-shell/pull/4723) in [duxlabs-dev/dux-shell](https://github.com/duxlabs-dev/dux-shell)
+5. 💪 Opened PR [#4722](https://github.com/duxlabs-dev/dux-shell/pull/4722) in [duxlabs-dev/dux-shell](https://github.com/duxlabs-dev/dux-shell)
 <!--END_SECTION:activity-->
 
 <img src="https://raw.githubusercontent.com/MuntasirSZN/MuntasirSZN/refs/heads/output/github-contribution-grid-snake.svg">
