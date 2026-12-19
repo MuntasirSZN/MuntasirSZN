@@ -26,11 +26,11 @@
 <img src="https://readme-typing-svg.herokuapp.com/?lines=⚡+Recent+Activity;&font=Poppins">
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#312464](https://github.com/Homebrew/homebrew-cask/pull/312464) in [Homebrew/homebrew-cask](https://github.com/Homebrew/homebrew-cask)
-2. ❌ Closed PR [#33](https://github.com/MuntasirSZN/fast-natord/pull/33) in [MuntasirSZN/fast-natord](https://github.com/MuntasirSZN/fast-natord)
-3. ❌ Closed PR [#29](https://github.com/MuntasirSZN/fast-natord/pull/29) in [MuntasirSZN/fast-natord](https://github.com/MuntasirSZN/fast-natord)
-4. ❌ Closed PR [#31](https://github.com/MuntasirSZN/fast-natord/pull/31) in [MuntasirSZN/fast-natord](https://github.com/MuntasirSZN/fast-natord)
-5. ❌ Closed PR [#30](https://github.com/MuntasirSZN/fast-natord/pull/30) in [MuntasirSZN/fast-natord](https://github.com/MuntasirSZN/fast-natord)
+1. 🎉 Merged PR [#176](https://github.com/MuntasirSZN/dotfiles/pull/176) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
+2. ℹ️ Labeled PR [#176](https://github.com/MuntasirSZN/dotfiles/pull/176) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
+3. ℹ️ Labeled PR [#176](https://github.com/MuntasirSZN/dotfiles/pull/176) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
+4. 💪 Opened PR [#176](https://github.com/MuntasirSZN/dotfiles/pull/176) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
+5. 💪 Opened PR [#312464](https://github.com/Homebrew/homebrew-cask/pull/312464) in [Homebrew/homebrew-cask](https://github.com/Homebrew/homebrew-cask)
 <!--END_SECTION:activity-->
 
 <img src="https://raw.githubusercontent.com/MuntasirSZN/MuntasirSZN/refs/heads/output/github-contribution-grid-snake.svg">
