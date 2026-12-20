@@ -26,11 +26,11 @@
 <img src="https://readme-typing-svg.herokuapp.com/?lines=⚡+Recent+Activity;&font=Poppins">
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#4723](https://github.com/duxlabs-dev/dux-shell/pull/4723) in [duxlabs-dev/dux-shell](https://github.com/duxlabs-dev/dux-shell)
-2. 🗣 Commented on [#4723](https://github.com/duxlabs-dev/dux-shell/pull/4723#issuecomment-7871109970) in [duxlabs-dev/dux-shell](https://github.com/duxlabs-dev/dux-shell)
-3. 💪 Opened PR [#4724](https://github.com/duxlabs-dev/dux-shell/pull/4724) in [duxlabs-dev/dux-shell](https://github.com/duxlabs-dev/dux-shell)
-4. 💪 Opened PR [#4723](https://github.com/duxlabs-dev/dux-shell/pull/4723) in [duxlabs-dev/dux-shell](https://github.com/duxlabs-dev/dux-shell)
-5. 💪 Opened PR [#4722](https://github.com/duxlabs-dev/dux-shell/pull/4722) in [duxlabs-dev/dux-shell](https://github.com/duxlabs-dev/dux-shell)
+1. 🎉 Merged PR [#177](https://github.com/MuntasirSZN/dotfiles/pull/177) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
+2. ℹ️ Labeled PR [#177](https://github.com/MuntasirSZN/dotfiles/pull/177) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
+3. ℹ️ Labeled PR [#177](https://github.com/MuntasirSZN/dotfiles/pull/177) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
+4. 💪 Opened PR [#177](https://github.com/MuntasirSZN/dotfiles/pull/177) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
+5. ❌ Closed PR [#4723](https://github.com/duxlabs-dev/dux-shell/pull/4723) in [duxlabs-dev/dux-shell](https://github.com/duxlabs-dev/dux-shell)
 <!--END_SECTION:activity-->
 
 <img src="https://raw.githubusercontent.com/MuntasirSZN/MuntasirSZN/refs/heads/output/github-contribution-grid-snake.svg">
