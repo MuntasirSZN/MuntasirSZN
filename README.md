@@ -26,11 +26,11 @@
 <img src="https://readme-typing-svg.herokuapp.com/?lines=⚡+Recent+Activity;&font=Poppins">
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#177](https://github.com/MuntasirSZN/dotfiles/pull/177) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
-2. ℹ️ Labeled PR [#177](https://github.com/MuntasirSZN/dotfiles/pull/177) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
-3. ℹ️ Labeled PR [#177](https://github.com/MuntasirSZN/dotfiles/pull/177) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
-4. 💪 Opened PR [#177](https://github.com/MuntasirSZN/dotfiles/pull/177) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
-5. ❌ Closed PR [#4723](https://github.com/duxlabs-dev/dux-shell/pull/4723) in [duxlabs-dev/dux-shell](https://github.com/duxlabs-dev/dux-shell)
+1. ℹ️ Assigned issue [#160](https://github.com/cordx56/rustowl/issues/160) in [cordx56/rustowl](https://github.com/cordx56/rustowl)
+2. ℹ️ Unassigned issue [#160](https://github.com/cordx56/rustowl/issues/160) in [cordx56/rustowl](https://github.com/cordx56/rustowl)
+3. ℹ️ Assigned issue [#16](https://github.com/cordx56/rustowl/issues/16) in [cordx56/rustowl](https://github.com/cordx56/rustowl)
+4. 🗣 Commented on [#16](https://github.com/cordx56/rustowl/issues/16#issuecomment-7905318928) in [cordx56/rustowl](https://github.com/cordx56/rustowl)
+5. 🗣 Commented on [#715](https://github.com/cordx56/rustowl/pull/715#issuecomment-7904734202) in [cordx56/rustowl](https://github.com/cordx56/rustowl)
 <!--END_SECTION:activity-->
 
 <img src="https://raw.githubusercontent.com/MuntasirSZN/MuntasirSZN/refs/heads/output/github-contribution-grid-snake.svg">
