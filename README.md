@@ -26,11 +26,11 @@
 <img src="https://readme-typing-svg.herokuapp.com/?lines=⚡+Recent+Activity;&font=Poppins">
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#4724](https://github.com/duxlabs-dev/dux-shell/pull/4724#issuecomment-7917327726) in [duxlabs-dev/dux-shell](https://github.com/duxlabs-dev/dux-shell)
-2. 🗣 Commented on [#4724](https://github.com/duxlabs-dev/dux-shell/pull/4724#issuecomment-7917277665) in [duxlabs-dev/dux-shell](https://github.com/duxlabs-dev/dux-shell)
-3. 💪 Opened PR [#254](https://github.com/duxlabs-dev/dux-docs/pull/254) in [duxlabs-dev/dux-docs](https://github.com/duxlabs-dev/dux-docs)
-4. 🎉 Merged PR [#4722](https://github.com/duxlabs-dev/dux-shell/pull/4722) in [duxlabs-dev/dux-shell](https://github.com/duxlabs-dev/dux-shell)
-5. 🎉 Merged PR [#72](https://github.com/duxlabs-dev/dux-greeter/pull/72) in [duxlabs-dev/dux-greeter](https://github.com/duxlabs-dev/dux-greeter)
+1. 🗣 Commented on [#23](https://github.com/scryer-media/crc-turbo/pull/23#issuecomment-7940485393) in [scryer-media/crc-turbo](https://github.com/scryer-media/crc-turbo)
+2. 🗣 Commented on [#23](https://github.com/scryer-media/crc-turbo/pull/23#issuecomment-7940247640) in [scryer-media/crc-turbo](https://github.com/scryer-media/crc-turbo)
+3. 🗣 Commented on [#23](https://github.com/scryer-media/crc-turbo/pull/23#issuecomment-7940117578) in [scryer-media/crc-turbo](https://github.com/scryer-media/crc-turbo)
+4. 🗣 Commented on [#23](https://github.com/scryer-media/crc-turbo/pull/23#issuecomment-7940080030) in [scryer-media/crc-turbo](https://github.com/scryer-media/crc-turbo)
+5. 💪 Opened PR [#26](https://github.com/scryer-media/crc-turbo/pull/26) in [scryer-media/crc-turbo](https://github.com/scryer-media/crc-turbo)
 <!--END_SECTION:activity-->
 
 <img src="https://raw.githubusercontent.com/MuntasirSZN/MuntasirSZN/refs/heads/output/github-contribution-grid-snake.svg">
