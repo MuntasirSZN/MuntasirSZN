@@ -26,11 +26,11 @@
 <img src="https://readme-typing-svg.herokuapp.com/?lines=⚡+Recent+Activity;&font=Poppins">
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#180](https://github.com/MuntasirSZN/dotfiles/pull/180) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
-2. ℹ️ Labeled PR [#180](https://github.com/MuntasirSZN/dotfiles/pull/180) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
-3. ℹ️ Labeled PR [#180](https://github.com/MuntasirSZN/dotfiles/pull/180) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
-4. ℹ️ Labeled PR [#180](https://github.com/MuntasirSZN/dotfiles/pull/180) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
-5. 💪 Opened PR [#180](https://github.com/MuntasirSZN/dotfiles/pull/180) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
+1. 🗣 Commented on [#21](https://github.com/scryer-media/crc-turbo/issues/21#issuecomment-8023029135) in [scryer-media/crc-turbo](https://github.com/scryer-media/crc-turbo)
+2. 🗣 Commented on [#21](https://github.com/scryer-media/crc-turbo/issues/21#issuecomment-8022476791) in [scryer-media/crc-turbo](https://github.com/scryer-media/crc-turbo)
+3. 💪 Opened PR [#29](https://github.com/scryer-media/crc-turbo/pull/29) in [scryer-media/crc-turbo](https://github.com/scryer-media/crc-turbo)
+4. 🗣 Commented on [#16](https://github.com/cordx56/rustowl/issues/16#issuecomment-8022329262) in [cordx56/rustowl](https://github.com/cordx56/rustowl)
+5. 🗣 Commented on [#4724](https://github.com/duxlabs-dev/dux-shell/pull/4724#issuecomment-8021750168) in [duxlabs-dev/dux-shell](https://github.com/duxlabs-dev/dux-shell)
 <!--END_SECTION:activity-->
 
 <img src="https://raw.githubusercontent.com/MuntasirSZN/MuntasirSZN/refs/heads/output/github-contribution-grid-snake.svg">
