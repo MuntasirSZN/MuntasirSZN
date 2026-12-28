@@ -26,11 +26,11 @@
 <img src="https://readme-typing-svg.herokuapp.com/?lines=⚡+Recent+Activity;&font=Poppins">
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#716](https://github.com/cordx56/rustowl/pull/716#issuecomment-8121615151) in [cordx56/rustowl](https://github.com/cordx56/rustowl)
-2. 🗣 Commented on [#716](https://github.com/cordx56/rustowl/pull/716#issuecomment-8116342126) in [cordx56/rustowl](https://github.com/cordx56/rustowl)
-3. 🗣 Commented on [#4833](https://github.com/duxlabs-dev/dux-shell/pull/4833#issuecomment-8115815919) in [duxlabs-dev/dux-shell](https://github.com/duxlabs-dev/dux-shell)
-4. 💪 Opened PR [#4833](https://github.com/duxlabs-dev/dux-shell/pull/4833) in [duxlabs-dev/dux-shell](https://github.com/duxlabs-dev/dux-shell)
-5. 🎉 Merged PR [#4724](https://github.com/duxlabs-dev/dux-shell/pull/4724) in [duxlabs-dev/dux-shell](https://github.com/duxlabs-dev/dux-shell)
+1. 🗣 Commented on [#254](https://github.com/duxlabs-dev/dux-docs/pull/254#issuecomment-8139600816) in [duxlabs-dev/dux-docs](https://github.com/duxlabs-dev/dux-docs)
+2. ❌ Closed PR [#254](https://github.com/duxlabs-dev/dux-docs/pull/254) in [duxlabs-dev/dux-docs](https://github.com/duxlabs-dev/dux-docs)
+3. 💪 Opened PR [#266](https://github.com/duxlabs-dev/dux-docs/pull/266) in [duxlabs-dev/dux-docs](https://github.com/duxlabs-dev/dux-docs)
+4. ℹ️ Labeled issue [#89](https://github.com/duxlabs-dev/dux-greeter/issues/89) in [duxlabs-dev/dux-greeter](https://github.com/duxlabs-dev/dux-greeter)
+5. ❗ Opened issue [#89](https://github.com/duxlabs-dev/dux-greeter/issues/89) in [duxlabs-dev/dux-greeter](https://github.com/duxlabs-dev/dux-greeter)
 <!--END_SECTION:activity-->
 
 <img src="https://raw.githubusercontent.com/MuntasirSZN/MuntasirSZN/refs/heads/output/github-contribution-grid-snake.svg">
