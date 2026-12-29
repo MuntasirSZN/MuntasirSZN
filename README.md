@@ -9,11 +9,13 @@
 <h3 align="left"><img src="https://readme-typing-svg.herokuapp.com/?lines=📊My+Statistics;&font=Poppins"></h3>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MuntasirSZN&theme=tokyonight&hide_border=true&show_icons=true&include_all_commits=true&count_private=true&hide_title=true&border_radius=16"/>
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MuntasirSZN&theme=tokyonight&border_radius=16&hide_border=true&show_icons=true&include_all_commits=true&count_private=true&hide_title=true"/>
+  <img height=165 src="https://github-readme-streak-stats.herokuapp.com/?user=MuntasirSZN&theme=tokyonight&hide_border=true&show_icons=true&include_all_commits=true&count_private=true&hide_title=true&border_radius=16"/>
+  <img height=165 src="https://github-stats-extended.vercel.app/api?username=MuntasirSZN&show_icons=true&include_all_commits=true&theme=tokyonight&border_radius=16&hide_border=true&count_private=true&hide_title=true"/>
+  <br>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=MuntasirSZN&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&border_radius=16"/>
 </p>
 
-<img src="https://readme-typing-svg.herokuapp.com/?lines=🌐+Socials;&font=Poppins">
+<img alight=left src="https://readme-typing-svg.herokuapp.com/?lines=🌐+Socials;&font=Poppins">
 
 <p>
   <a href="https://discord.com/users/1188396605125165126"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/discord.svg" alt="Discord" height="64" width="64"></a>
