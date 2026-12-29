@@ -9,8 +9,8 @@
 <h3 align="left"><img src="https://readme-typing-svg.herokuapp.com/?lines=📊My+Statistics;&font=Poppins"></h3>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MuntasirSZN&theme=tokyonight&hide_border=true"/>
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MuntasirSZN&theme=tokyonight"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MuntasirSZN&theme=tokyonight&hide_border=true&show_icons=true&include_all_commits=true&count_private=true&hide_title=true&border_radius=16"/>
+  <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MuntasirSZN&theme=tokyonight&border_radius=16&hide_border=true&show_icons=true&include_all_commits=true&count_private=true&hide_title=true"/>
 </p>
 
 <img src="https://readme-typing-svg.herokuapp.com/?lines=🌐+Socials;&font=Poppins">
