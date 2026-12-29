@@ -26,11 +26,11 @@
 <img src="https://readme-typing-svg.herokuapp.com/?lines=⚡+Recent+Activity;&font=Poppins">
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#5](https://github.com/ph1losof/ecolog-lsp/pull/5) in [ph1losof/ecolog-lsp](https://github.com/ph1losof/ecolog-lsp)
-2. 💪 Opened PR [#2](https://github.com/ph1losof/ecolog2.nvim/pull/2) in [ph1losof/ecolog2.nvim](https://github.com/ph1losof/ecolog2.nvim)
-3. 🗣 Commented on [#254](https://github.com/duxlabs-dev/dux-docs/pull/254#issuecomment-8139600816) in [duxlabs-dev/dux-docs](https://github.com/duxlabs-dev/dux-docs)
-4. ❌ Closed PR [#254](https://github.com/duxlabs-dev/dux-docs/pull/254) in [duxlabs-dev/dux-docs](https://github.com/duxlabs-dev/dux-docs)
-5. 💪 Opened PR [#266](https://github.com/duxlabs-dev/dux-docs/pull/266) in [duxlabs-dev/dux-docs](https://github.com/duxlabs-dev/dux-docs)
+1. 💪 Opened PR [#678](https://github.com/kmscon/kmscon/pull/678) in [kmscon/kmscon](https://github.com/kmscon/kmscon)
+2. 🎉 Merged PR [#186](https://github.com/MuntasirSZN/dotfiles/pull/186) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
+3. ℹ️ Labeled PR [#186](https://github.com/MuntasirSZN/dotfiles/pull/186) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
+4. ℹ️ Labeled PR [#186](https://github.com/MuntasirSZN/dotfiles/pull/186) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
+5. 💪 Opened PR [#186](https://github.com/MuntasirSZN/dotfiles/pull/186) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
 <!--END_SECTION:activity-->
 
 <img src="https://raw.githubusercontent.com/MuntasirSZN/MuntasirSZN/refs/heads/output/github-contribution-grid-snake.svg">
