@@ -10,8 +10,9 @@
 
 <p align="center">
   <img height=165 src="https://github-readme-streak-stats.herokuapp.com/?user=MuntasirSZN&theme=tokyonight&hide_border=true&show_icons=true&include_all_commits=true&count_private=true&hide_title=true&border_radius=16"/>
+  <br><br>
   <img height=165 src="https://github-stats-extended.vercel.app/api?username=MuntasirSZN&show_icons=true&include_all_commits=true&theme=tokyonight&border_radius=16&hide_border=true&count_private=true&hide_title=true"/>
-  <br>
+  <br><br>
   <img src="https://github-stats-extended.vercel.app/api/top-langs?username=MuntasirSZN&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&border_radius=16"/>
 </p>
 
