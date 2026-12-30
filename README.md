@@ -29,11 +29,11 @@
 <img src="https://readme-typing-svg.herokuapp.com/?lines=⚡+Recent+Activity;&font=Poppins">
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#280](https://github.com/Defelo/nixpkgs-review-gha/issues/280) in [Defelo/nixpkgs-review-gha](https://github.com/Defelo/nixpkgs-review-gha)
-2. 🗣 Commented on [#678](https://github.com/kmscon/kmscon/pull/678#issuecomment-8193652246) in [kmscon/kmscon](https://github.com/kmscon/kmscon)
-3. 🗣 Commented on [#608968](https://github.com/NixOS/nixpkgs/pull/608968#issuecomment-8193520473) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
-4. 🗣 Commented on [#608968](https://github.com/NixOS/nixpkgs/pull/608968#issuecomment-8193409355) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
-5. 💪 Opened PR [#608968](https://github.com/NixOS/nixpkgs/pull/608968) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
+1. 🗣 Commented on [#604767](https://github.com/NixOS/nixpkgs/pull/604767#issuecomment-8212596191) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
+2. 🗣 Commented on [#604588](https://github.com/NixOS/nixpkgs/pull/604588#issuecomment-8212511543) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
+3. 🗣 Commented on [#604588](https://github.com/NixOS/nixpkgs/pull/604588#issuecomment-8212401985) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
+4. 🗣 Commented on [#604582](https://github.com/NixOS/nixpkgs/pull/604582#issuecomment-8212390954) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
+5. 🎉 Merged PR [#187](https://github.com/MuntasirSZN/dotfiles/pull/187) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
 <!--END_SECTION:activity-->
 
 <img src="https://raw.githubusercontent.com/MuntasirSZN/MuntasirSZN/refs/heads/output/github-contribution-grid-snake.svg">
