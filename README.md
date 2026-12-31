@@ -29,11 +29,11 @@
 <img src="https://readme-typing-svg.herokuapp.com/?lines=⚡+Recent+Activity;&font=Poppins">
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#7](https://github.com/awxkee/novtb/issues/7) in [awxkee/novtb](https://github.com/awxkee/novtb)
-2. 🗣 Commented on [#604767](https://github.com/NixOS/nixpkgs/pull/604767#issuecomment-8212596191) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
-3. 🗣 Commented on [#604588](https://github.com/NixOS/nixpkgs/pull/604588#issuecomment-8212511543) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
-4. 🗣 Commented on [#604588](https://github.com/NixOS/nixpkgs/pull/604588#issuecomment-8212401985) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
-5. 🗣 Commented on [#604582](https://github.com/NixOS/nixpkgs/pull/604582#issuecomment-8212390954) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
+1. 🎉 Merged PR [#188](https://github.com/MuntasirSZN/dotfiles/pull/188) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
+2. ℹ️ Labeled PR [#188](https://github.com/MuntasirSZN/dotfiles/pull/188) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
+3. ℹ️ Labeled PR [#188](https://github.com/MuntasirSZN/dotfiles/pull/188) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
+4. 💪 Opened PR [#188](https://github.com/MuntasirSZN/dotfiles/pull/188) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
+5. ❗ Opened issue [#7](https://github.com/awxkee/novtb/issues/7) in [awxkee/novtb](https://github.com/awxkee/novtb)
 <!--END_SECTION:activity-->
 
 <img src="https://raw.githubusercontent.com/MuntasirSZN/MuntasirSZN/refs/heads/output/github-contribution-grid-snake.svg">
