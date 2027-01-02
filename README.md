@@ -29,11 +29,11 @@
 <img src="https://readme-typing-svg.herokuapp.com/?lines=⚡+Recent+Activity;&font=Poppins">
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#555904](https://github.com/NixOS/nixpkgs/issues/555904) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
-2. 🗣 Commented on [#555904](https://github.com/NixOS/nixpkgs/issues/555904#issuecomment-8285739158) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
-3. 💪 Opened PR [#610214](https://github.com/NixOS/nixpkgs/pull/610214) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
-4. 💪 Opened PR [#610168](https://github.com/NixOS/nixpkgs/pull/610168) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
-5. 🎉 Merged PR [#189](https://github.com/MuntasirSZN/dotfiles/pull/189) in [MuntasirSZN/dotfiles](https://github.com/MuntasirSZN/dotfiles)
+1. ℹ️ Reopened PR [#610484](https://github.com/NixOS/nixpkgs/pull/610484) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
+2. ❌ Closed PR [#610484](https://github.com/NixOS/nixpkgs/pull/610484) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
+3. 🗣 Commented on [#804](https://github.com/cordx56/rustowl/pull/804#issuecomment-8302986868) in [cordx56/rustowl](https://github.com/cordx56/rustowl)
+4. 💪 Opened PR [#804](https://github.com/cordx56/rustowl/pull/804) in [cordx56/rustowl](https://github.com/cordx56/rustowl)
+5. 💪 Opened PR [#610484](https://github.com/NixOS/nixpkgs/pull/610484) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
 <!--END_SECTION:activity-->
 
 <img src="https://raw.githubusercontent.com/MuntasirSZN/MuntasirSZN/refs/heads/output/github-contribution-grid-snake.svg">
